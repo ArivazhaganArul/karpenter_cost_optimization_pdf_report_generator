@@ -1,0 +1,11 @@
+Python 3.9+
+
+pip packages:
+- reportlab → for PDF generation
+- tqdm → for progress bar 
+- boto3 → AWS SDK for Python (To update AWS instance type data in instance_spec.py)
+- aws cli → To do AWS api calls
+
+External tools (must be installed on the system):
+- kubectl → Kubernetes CLI
+- kube-capacity → for node CPU/memory usage

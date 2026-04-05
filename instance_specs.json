@@ -1,0 +1,3842 @@
+{
+  "r6in.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "m5ad.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "t2.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "r6id.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "m8g.24xlarge": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "c6i.32xlarge": {
+    "cpu": 128,
+    "mem": 256
+  },
+  "r5a.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "x2gd.8xlarge": {
+    "cpu": 32,
+    "mem": 512
+  },
+  "m8g.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "m7g.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "r7iz.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "i8ge.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "is4gen.4xlarge": {
+    "cpu": 16,
+    "mem": 96
+  },
+  "i4i.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "r8g.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "f1.2xlarge": {
+    "cpu": 8,
+    "mem": 122
+  },
+  "g5.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "m8a.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "x2iezn.4xlarge": {
+    "cpu": 16,
+    "mem": 512
+  },
+  "x2gd.metal": {
+    "cpu": 64,
+    "mem": 1024
+  },
+  "r8g.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "t1.micro": {
+    "cpu": 1,
+    "mem": 0
+  },
+  "r5a.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "r6gd.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "m5n.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "i7ie.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "g5.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "m8i.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "r6a.metal": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "r8a.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "c7g.8xlarge": {
+    "cpu": 32,
+    "mem": 64
+  },
+  "c7i.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "m6gd.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "c3.large": {
+    "cpu": 2,
+    "mem": 3
+  },
+  "m6gd.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "m6a.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "c6a.24xlarge": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "i8ge.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "r8i.48xlarge": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "m5a.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "m6id.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "x2iedn.2xlarge": {
+    "cpu": 8,
+    "mem": 256
+  },
+  "c8g.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "m7i-flex.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "m5a.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "c3.8xlarge": {
+    "cpu": 32,
+    "mem": 60
+  },
+  "r7iz.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "c7gn.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "r6i.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "r6g.medium": {
+    "cpu": 1,
+    "mem": 8
+  },
+  "i3en.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "i8g.metal-48xl": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "x1e.2xlarge": {
+    "cpu": 8,
+    "mem": 244
+  },
+  "m5d.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "c8a.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "m8a.medium": {
+    "cpu": 1,
+    "mem": 4
+  },
+  "r8gd.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "r6a.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "r7a.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "r5dn.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "m7i.metal-24xl": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "m5zn.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "r5n.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "r5.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "x1e.8xlarge": {
+    "cpu": 32,
+    "mem": 976
+  },
+  "r6g.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "c6gd.metal": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "c7gn.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "c8g.48xlarge": {
+    "cpu": 192,
+    "mem": 384
+  },
+  "m6id.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "r6a.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "c6in.24xlarge": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "m6gd.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "r8a.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "is4gen.xlarge": {
+    "cpu": 4,
+    "mem": 24
+  },
+  "r8g.metal-24xl": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "r7iz.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "c8gn.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "c8gd.48xlarge": {
+    "cpu": 192,
+    "mem": 384
+  },
+  "m7gd.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "m2.4xlarge": {
+    "cpu": 8,
+    "mem": 68
+  },
+  "r7a.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "i3en.3xlarge": {
+    "cpu": 12,
+    "mem": 96
+  },
+  "r6idn.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "u7i-6tb.112xlarge": {
+    "cpu": 448,
+    "mem": 6144
+  },
+  "m8gd.metal-48xl": {
+    "cpu": 192,
+    "mem": 768
+  },
+  "c5ad.24xlarge": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "r6in.metal": {
+    "cpu": 128,
+    "mem": 1024
+  },
+  "r6gd.medium": {
+    "cpu": 1,
+    "mem": 8
+  },
+  "c6gn.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "m7i.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "c7a.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "i7ie.18xlarge": {
+    "cpu": 72,
+    "mem": 576
+  },
+  "inf2.48xlarge": {
+    "cpu": 192,
+    "mem": 768
+  },
+  "d3en.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "c7gd.medium": {
+    "cpu": 1,
+    "mem": 2
+  },
+  "c6a.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "hpc7a.96xlarge": {
+    "cpu": 192,
+    "mem": 768
+  },
+  "t4g.nano": {
+    "cpu": 2,
+    "mem": 0
+  },
+  "m6idn.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "c8g.24xlarge": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "i2.2xlarge": {
+    "cpu": 8,
+    "mem": 61
+  },
+  "i7i.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "c5n.large": {
+    "cpu": 2,
+    "mem": 5
+  },
+  "r8i.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "inf2.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "m8g.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "i7ie.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "m6a.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "c6g.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "c5n.2xlarge": {
+    "cpu": 8,
+    "mem": 21
+  },
+  "c8gd.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "r6g.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "r6idn.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "m6gd.medium": {
+    "cpu": 1,
+    "mem": 4
+  },
+  "c4.8xlarge": {
+    "cpu": 36,
+    "mem": 60
+  },
+  "m6id.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "m5zn.6xlarge": {
+    "cpu": 24,
+    "mem": 96
+  },
+  "m6idn.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "im4gn.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "c6id.8xlarge": {
+    "cpu": 32,
+    "mem": 64
+  },
+  "c7i-flex.8xlarge": {
+    "cpu": 32,
+    "mem": 64
+  },
+  "d2.8xlarge": {
+    "cpu": 36,
+    "mem": 244
+  },
+  "m5dn.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "r3.large": {
+    "cpu": 2,
+    "mem": 15
+  },
+  "m4.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "m5.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "m5d.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "c6i.8xlarge": {
+    "cpu": 32,
+    "mem": 64
+  },
+  "r7gd.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "r6id.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "m6i.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "r6idn.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "c6in.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "x1e.32xlarge": {
+    "cpu": 128,
+    "mem": 3904
+  },
+  "c7gn.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "r6id.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "m8g.metal-48xl": {
+    "cpu": 192,
+    "mem": 768
+  },
+  "r8a.medium": {
+    "cpu": 1,
+    "mem": 8
+  },
+  "x2iedn.xlarge": {
+    "cpu": 4,
+    "mem": 128
+  },
+  "c7i.8xlarge": {
+    "cpu": 32,
+    "mem": 64
+  },
+  "c4.4xlarge": {
+    "cpu": 16,
+    "mem": 30
+  },
+  "i4i.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "i8ge.18xlarge": {
+    "cpu": 72,
+    "mem": 576
+  },
+  "r6in.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "m5dn.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "m7gd.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "m5dn.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "i4g.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "d3en.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "r7iz.32xlarge": {
+    "cpu": 128,
+    "mem": 1024
+  },
+  "c5d.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "c8g.8xlarge": {
+    "cpu": 32,
+    "mem": 64
+  },
+  "r8i.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "r6id.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "c7a.medium": {
+    "cpu": 1,
+    "mem": 2
+  },
+  "x1.16xlarge": {
+    "cpu": 64,
+    "mem": 976
+  },
+  "c6a.48xlarge": {
+    "cpu": 192,
+    "mem": 384
+  },
+  "r8i-flex.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "c6i.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "m7gd.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "im4gn.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "z1d.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "c7g.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "c7i-flex.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "c6i.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "c8a.medium": {
+    "cpu": 1,
+    "mem": 2
+  },
+  "i3en.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "r4.16xlarge": {
+    "cpu": 64,
+    "mem": 488
+  },
+  "r5ad.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "c7a.metal-48xl": {
+    "cpu": 192,
+    "mem": 384
+  },
+  "r8i.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "r8i.32xlarge": {
+    "cpu": 128,
+    "mem": 1024
+  },
+  "m7i.24xlarge": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "c6i.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "r8g.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "r6g.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "r7i.metal-48xl": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "hpc7g.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "r8gd.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "c6a.32xlarge": {
+    "cpu": 128,
+    "mem": 256
+  },
+  "c8gn.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "m8i.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "r7a.32xlarge": {
+    "cpu": 128,
+    "mem": 1024
+  },
+  "r5b.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "m5zn.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "r7iz.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "m8a.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "m7i.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "c5.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "c5ad.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "r6gd.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "m5a.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "m8a.48xlarge": {
+    "cpu": 192,
+    "mem": 768
+  },
+  "c8gd.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "m7a.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "m5ad.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "c6id.24xlarge": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "c5ad.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "m7g.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "m5d.metal": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "r6i.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "r6id.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "c5a.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "c7a.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "m8i-flex.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "c6i.24xlarge": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "c6in.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "c7a.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "t4g.medium": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "i7ie.3xlarge": {
+    "cpu": 12,
+    "mem": 96
+  },
+  "m6in.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "i4g.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "c8g.metal-48xl": {
+    "cpu": 192,
+    "mem": 384
+  },
+  "c7i-flex.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "m6idn.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "r5a.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "m6id.32xlarge": {
+    "cpu": 128,
+    "mem": 512
+  },
+  "t3.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "r7i.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "c7g.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "c6gn.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "m7i.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "r7a.medium": {
+    "cpu": 1,
+    "mem": 8
+  },
+  "i7i.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "r5a.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "i4g.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "c7a.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "g4dn.metal": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "c8a.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "m5.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "a1.medium": {
+    "cpu": 1,
+    "mem": 2
+  },
+  "c6gn.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "m5dn.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "m7a.32xlarge": {
+    "cpu": 128,
+    "mem": 512
+  },
+  "m6g.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "m5ad.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "r5ad.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "x2idn.24xlarge": {
+    "cpu": 96,
+    "mem": 1536
+  },
+  "x2iezn.8xlarge": {
+    "cpu": 32,
+    "mem": 1024
+  },
+  "m7gd.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "m6in.24xlarge": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "r6idn.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "im4gn.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "r8gd.medium": {
+    "cpu": 1,
+    "mem": 8
+  },
+  "m6a.metal": {
+    "cpu": 192,
+    "mem": 768
+  },
+  "c8gd.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "inf1.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "i8ge.48xlarge": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "m6in.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "r3.8xlarge": {
+    "cpu": 32,
+    "mem": 244
+  },
+  "g4ad.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "m5.24xlarge": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "d2.2xlarge": {
+    "cpu": 8,
+    "mem": 61
+  },
+  "m7a.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "x2gd.4xlarge": {
+    "cpu": 16,
+    "mem": 256
+  },
+  "c6g.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "r7g.medium": {
+    "cpu": 1,
+    "mem": 8
+  },
+  "m6in.32xlarge": {
+    "cpu": 128,
+    "mem": 512
+  },
+  "r8a.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "c7gn.8xlarge": {
+    "cpu": 32,
+    "mem": 64
+  },
+  "m5dn.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "r6i.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "r6idn.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "r8g.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "i7i.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "t3a.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "m7g.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "m5d.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "m8a.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "m6g.metal": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "m8gd.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "r7gd.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "m5.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "r5ad.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "r6gd.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "m6i.24xlarge": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "m6gd.metal": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "i7ie.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "g4ad.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "i4i.metal": {
+    "cpu": 128,
+    "mem": 1024
+  },
+  "r7a.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "r7a.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "m5d.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "r5b.metal": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "c6g.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "i7i.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "m7i-flex.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "r8g.medium": {
+    "cpu": 1,
+    "mem": 8
+  },
+  "c5d.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "r7gd.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "c5ad.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "r8i.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "r8gd.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "r6in.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "hpc7g.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "m5.metal": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "m5ad.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "c6id.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "c8gd.24xlarge": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "m5zn.3xlarge": {
+    "cpu": 12,
+    "mem": 48
+  },
+  "c7i.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "g4dn.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "c6g.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "a1.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "c5n.4xlarge": {
+    "cpu": 16,
+    "mem": 42
+  },
+  "mac1.metal": {
+    "cpu": 12,
+    "mem": 32
+  },
+  "m7g.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "c5d.24xlarge": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "r7iz.metal-16xl": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "c7gd.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "t2.micro": {
+    "cpu": 1,
+    "mem": 1
+  },
+  "r5.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "r8a.48xlarge": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "m7gd.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "r6g.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "x2gd.16xlarge": {
+    "cpu": 64,
+    "mem": 1024
+  },
+  "r5b.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "c7g.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "h1.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "t3.medium": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "r7i.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "r6g.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "c8gn.8xlarge": {
+    "cpu": 32,
+    "mem": 64
+  },
+  "c5d.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "c8gn.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "d3.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "u7i-12tb.224xlarge": {
+    "cpu": 896,
+    "mem": 12288
+  },
+  "m5n.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "c5n.9xlarge": {
+    "cpu": 36,
+    "mem": 96
+  },
+  "c8gd.metal-48xl": {
+    "cpu": 192,
+    "mem": 384
+  },
+  "c6in.8xlarge": {
+    "cpu": 32,
+    "mem": 64
+  },
+  "z1d.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "r6a.32xlarge": {
+    "cpu": 128,
+    "mem": 1024
+  },
+  "t4g.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "c8gd.metal-24xl": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "i8g.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "r5.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "c5.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "c6gn.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "m8g.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "m2.2xlarge": {
+    "cpu": 4,
+    "mem": 34
+  },
+  "r5a.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "r8i.96xlarge": {
+    "cpu": 384,
+    "mem": 3072
+  },
+  "c6i.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "r8i.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "i4g.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "m5ad.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "r5n.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "x2iedn.metal": {
+    "cpu": 128,
+    "mem": 4096
+  },
+  "c6gd.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "u-3tb1.56xlarge": {
+    "cpu": 224,
+    "mem": 3072
+  },
+  "r7g.metal": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "c5a.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "t3.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "c6in.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "c7gd.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "c1.xlarge": {
+    "cpu": 8,
+    "mem": 7
+  },
+  "x2gd.medium": {
+    "cpu": 1,
+    "mem": 16
+  },
+  "c7i.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "p3.2xlarge": {
+    "cpu": 8,
+    "mem": 61
+  },
+  "t3.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "m4.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "c5.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "mac2.metal": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "r7g.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "d3.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "r6a.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "g4ad.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "c5a.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "c1.medium": {
+    "cpu": 2,
+    "mem": 1
+  },
+  "m5n.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "r6a.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "vt1.3xlarge": {
+    "cpu": 12,
+    "mem": 24
+  },
+  "i8g.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "c8gn.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "t2.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "r5d.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "inf2.24xlarge": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "a1.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "m6i.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "i8ge.3xlarge": {
+    "cpu": 12,
+    "mem": 96
+  },
+  "r7g.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "t3a.small": {
+    "cpu": 2,
+    "mem": 2
+  },
+  "m8gd.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "r8gd.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "r6gd.metal": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "c7i.metal-24xl": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "t3a.medium": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "c8g.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "c7a.8xlarge": {
+    "cpu": 32,
+    "mem": 64
+  },
+  "i4i.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "g5.24xlarge": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "c6id.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "m6gd.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "m7g.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "m8a.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "i7ie.metal-48xl": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "c4.large": {
+    "cpu": 2,
+    "mem": 3
+  },
+  "c5ad.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "r5b.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "m6g.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "m7a.medium": {
+    "cpu": 1,
+    "mem": 4
+  },
+  "c6a.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "r5b.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "m8g.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "c8a.metal-24xl": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "r7gd.medium": {
+    "cpu": 1,
+    "mem": 8
+  },
+  "r8g.48xlarge": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "r6a.48xlarge": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "c7i-flex.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "i7i.metal-24xl": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "r5.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "m6i.metal": {
+    "cpu": 128,
+    "mem": 512
+  },
+  "hpc7a.24xlarge": {
+    "cpu": 48,
+    "mem": 768
+  },
+  "c5.24xlarge": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "r5dn.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "h1.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "m8i-flex.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "c7i-flex.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "r6id.32xlarge": {
+    "cpu": 128,
+    "mem": 1024
+  },
+  "inf1.6xlarge": {
+    "cpu": 24,
+    "mem": 48
+  },
+  "i4i.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "r3.2xlarge": {
+    "cpu": 8,
+    "mem": 61
+  },
+  "r5dn.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "m7i.48xlarge": {
+    "cpu": 192,
+    "mem": 768
+  },
+  "m7gd.metal": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "u-6tb1.56xlarge": {
+    "cpu": 224,
+    "mem": 6144
+  },
+  "r7i.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "u7in-16tb.224xlarge": {
+    "cpu": 896,
+    "mem": 16384
+  },
+  "vt1.6xlarge": {
+    "cpu": 24,
+    "mem": 48
+  },
+  "x2gd.2xlarge": {
+    "cpu": 8,
+    "mem": 128
+  },
+  "m7gd.medium": {
+    "cpu": 1,
+    "mem": 4
+  },
+  "c8gn.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "c7gn.metal": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "c5a.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "r6in.32xlarge": {
+    "cpu": 128,
+    "mem": 1024
+  },
+  "r6gd.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "hpc7g.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "c8a.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "m6i.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "r8a.metal-24xl": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "d3en.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "c7i.24xlarge": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "m6idn.32xlarge": {
+    "cpu": 128,
+    "mem": 512
+  },
+  "r5n.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "r5d.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "c6gd.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "p4d.24xlarge": {
+    "cpu": 96,
+    "mem": 1152
+  },
+  "c7i-flex.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "m3.xlarge": {
+    "cpu": 4,
+    "mem": 15
+  },
+  "r5ad.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "r7iz.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "r5.metal": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "i8g.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "m1.xlarge": {
+    "cpu": 4,
+    "mem": 15
+  },
+  "i7ie.48xlarge": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "r3.4xlarge": {
+    "cpu": 16,
+    "mem": 122
+  },
+  "r5b.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "m6in.metal": {
+    "cpu": 128,
+    "mem": 512
+  },
+  "r8i-flex.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "m8i.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "c7i-flex.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "r5b.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "r7i.metal-24xl": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "m6g.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "r7gd.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "i8g.metal-24xl": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "r8a.metal-48xl": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "m6a.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "inf1.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "c5a.24xlarge": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "c7a.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "i8g.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "r5dn.metal": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "c6gn.medium": {
+    "cpu": 1,
+    "mem": 2
+  },
+  "d3.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "d3en.6xlarge": {
+    "cpu": 24,
+    "mem": 96
+  },
+  "c5d.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "m4.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "m8a.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "c6in.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "r8gd.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "r5d.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "i4g.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "c7gd.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "m5n.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "r6id.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "c6a.8xlarge": {
+    "cpu": 32,
+    "mem": 64
+  },
+  "r8i.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "r7i.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "m8i.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "x2gd.xlarge": {
+    "cpu": 4,
+    "mem": 64
+  },
+  "c3.xlarge": {
+    "cpu": 4,
+    "mem": 7
+  },
+  "g5.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "c7i.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "c8gn.48xlarge": {
+    "cpu": 192,
+    "mem": 384
+  },
+  "m8a.metal-48xl": {
+    "cpu": 192,
+    "mem": 768
+  },
+  "m6idn.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "r5a.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "r6i.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "r7a.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "r6idn.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "x2iezn.12xlarge": {
+    "cpu": 48,
+    "mem": 1536
+  },
+  "c5.9xlarge": {
+    "cpu": 36,
+    "mem": 72
+  },
+  "m7i-flex.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "r5d.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "i7i.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "m5zn.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "c6in.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "m8i.32xlarge": {
+    "cpu": 128,
+    "mem": 512
+  },
+  "m8gd.24xlarge": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "m6id.metal": {
+    "cpu": 128,
+    "mem": 512
+  },
+  "t4g.small": {
+    "cpu": 2,
+    "mem": 2
+  },
+  "t4g.micro": {
+    "cpu": 2,
+    "mem": 1
+  },
+  "c7a.24xlarge": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "r5ad.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "m8gd.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "c4.xlarge": {
+    "cpu": 4,
+    "mem": 7
+  },
+  "c5ad.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "c7g.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "m5dn.metal": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "u-6tb1.112xlarge": {
+    "cpu": 448,
+    "mem": 6144
+  },
+  "m5d.24xlarge": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "hpc7a.12xlarge": {
+    "cpu": 24,
+    "mem": 768
+  },
+  "c4.2xlarge": {
+    "cpu": 8,
+    "mem": 15
+  },
+  "m6g.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "r7gd.metal": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "m6in.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "r5d.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "c7g.medium": {
+    "cpu": 1,
+    "mem": 2
+  },
+  "r7g.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "m8gd.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "m7gd.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "m7a.48xlarge": {
+    "cpu": 192,
+    "mem": 768
+  },
+  "i8ge.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "r8gd.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "t4g.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "i4i.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "r7gd.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "r4.2xlarge": {
+    "cpu": 8,
+    "mem": 61
+  },
+  "i2.xlarge": {
+    "cpu": 4,
+    "mem": 30
+  },
+  "c6id.32xlarge": {
+    "cpu": 128,
+    "mem": 256
+  },
+  "m5n.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "r8g.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "h1.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "i8g.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "c6a.metal": {
+    "cpu": 192,
+    "mem": 384
+  },
+  "m6a.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "c8a.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "m5zn.metal": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "m4.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "x2idn.metal": {
+    "cpu": 128,
+    "mem": 2048
+  },
+  "c5d.18xlarge": {
+    "cpu": 72,
+    "mem": 144
+  },
+  "c8a.48xlarge": {
+    "cpu": 192,
+    "mem": 384
+  },
+  "r6idn.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "c7i.metal-48xl": {
+    "cpu": 192,
+    "mem": 384
+  },
+  "c6a.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "c8gd.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "t3.nano": {
+    "cpu": 2,
+    "mem": 0
+  },
+  "r7gd.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "m7a.24xlarge": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "i7ie.metal-24xl": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "a1.metal": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "t3.micro": {
+    "cpu": 2,
+    "mem": 1
+  },
+  "m5.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "r7i.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "i3.xlarge": {
+    "cpu": 4,
+    "mem": 30
+  },
+  "c5n.18xlarge": {
+    "cpu": 72,
+    "mem": 192
+  },
+  "m8i.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "m6i.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "r4.xlarge": {
+    "cpu": 4,
+    "mem": 30
+  },
+  "i7i.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "r6a.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "m5a.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "is4gen.2xlarge": {
+    "cpu": 8,
+    "mem": 48
+  },
+  "x2iedn.4xlarge": {
+    "cpu": 16,
+    "mem": 512
+  },
+  "i4g.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "r8i-flex.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "x2gd.12xlarge": {
+    "cpu": 48,
+    "mem": 768
+  },
+  "i8ge.metal-24xl": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "m8g.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "m7g.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "c8g.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "r6in.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "r7g.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "r8gd.metal-24xl": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "c5.metal": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "m6i.32xlarge": {
+    "cpu": 128,
+    "mem": 512
+  },
+  "r5n.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "r8a.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "r5d.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "m6idn.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "r5n.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "r3.xlarge": {
+    "cpu": 4,
+    "mem": 30
+  },
+  "c7a.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "m6id.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "c8gd.medium": {
+    "cpu": 1,
+    "mem": 2
+  },
+  "m8g.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "h1.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "r5dn.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "u7i-8tb.112xlarge": {
+    "cpu": 448,
+    "mem": 8192
+  },
+  "x2iedn.16xlarge": {
+    "cpu": 64,
+    "mem": 2048
+  },
+  "r8gd.metal-48xl": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "c7a.48xlarge": {
+    "cpu": 192,
+    "mem": 384
+  },
+  "c7gd.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "r6a.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "m5dn.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "r8g.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "a1.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "m6in.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "c3.4xlarge": {
+    "cpu": 16,
+    "mem": 30
+  },
+  "r7i.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "m5dn.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "r7a.metal-48xl": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "m6in.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "m5ad.24xlarge": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "c6a.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "m8g.48xlarge": {
+    "cpu": 192,
+    "mem": 768
+  },
+  "g5.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "r6i.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "r6idn.metal": {
+    "cpu": 128,
+    "mem": 1024
+  },
+  "m7g.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "c7a.32xlarge": {
+    "cpu": 128,
+    "mem": 256
+  },
+  "inf2.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "x2iezn.2xlarge": {
+    "cpu": 8,
+    "mem": 256
+  },
+  "m5zn.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "x1e.16xlarge": {
+    "cpu": 64,
+    "mem": 1952
+  },
+  "m8i.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "r5b.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "i2.8xlarge": {
+    "cpu": 32,
+    "mem": 244
+  },
+  "c5a.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "m8gd.medium": {
+    "cpu": 1,
+    "mem": 4
+  },
+  "m8g.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "i8g.48xlarge": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "c5.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "c7gd.8xlarge": {
+    "cpu": 32,
+    "mem": 64
+  },
+  "r5d.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "i8ge.metal-48xl": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "i7i.metal-48xl": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "m5ad.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "r6id.metal": {
+    "cpu": 128,
+    "mem": 1024
+  },
+  "r5.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "i3.large": {
+    "cpu": 2,
+    "mem": 15
+  },
+  "c5d.metal": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "m8i.metal-96xl": {
+    "cpu": 384,
+    "mem": 1536
+  },
+  "z1d.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "x2gd.large": {
+    "cpu": 2,
+    "mem": 32
+  },
+  "m6g.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "m7a.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "m6idn.metal": {
+    "cpu": 128,
+    "mem": 512
+  },
+  "m5.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "z1d.metal": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "c8a.24xlarge": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "m6gd.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "t2.medium": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "c8a.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "m4.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "m7i-flex.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "r5n.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "m6idn.24xlarge": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "r8a.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "c5d.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "c5n.metal": {
+    "cpu": 72,
+    "mem": 192
+  },
+  "c6id.metal": {
+    "cpu": 128,
+    "mem": 256
+  },
+  "r8i.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "m7i.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "r5.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "r6in.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "m6g.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "m5d.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "c8g.metal-24xl": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "r6i.metal": {
+    "cpu": 128,
+    "mem": 1024
+  },
+  "mac-m4.metal": {
+    "cpu": 10,
+    "mem": 24
+  },
+  "t4g.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "m8gd.48xlarge": {
+    "cpu": 192,
+    "mem": 768
+  },
+  "c6in.32xlarge": {
+    "cpu": 128,
+    "mem": 256
+  },
+  "c8gd.8xlarge": {
+    "cpu": 32,
+    "mem": 64
+  },
+  "t3a.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "r7a.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "r5dn.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "i8g.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "c7g.metal": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "r5.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "r6gd.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "r5ad.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "x2idn.32xlarge": {
+    "cpu": 128,
+    "mem": 2048
+  },
+  "g5.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "r8i.metal-96xl": {
+    "cpu": 384,
+    "mem": 3072
+  },
+  "is4gen.large": {
+    "cpu": 2,
+    "mem": 12
+  },
+  "i2.4xlarge": {
+    "cpu": 16,
+    "mem": 122
+  },
+  "g4dn.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "c8a.8xlarge": {
+    "cpu": 32,
+    "mem": 64
+  },
+  "m3.2xlarge": {
+    "cpu": 8,
+    "mem": 30
+  },
+  "r6id.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "r8a.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "m7a.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "m8i.48xlarge": {
+    "cpu": 192,
+    "mem": 768
+  },
+  "x2idn.16xlarge": {
+    "cpu": 64,
+    "mem": 1024
+  },
+  "m7a.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "r6g.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "c8g.medium": {
+    "cpu": 1,
+    "mem": 2
+  },
+  "c7i.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "r6in.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "m8gd.metal-24xl": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "c8gd.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "m6a.24xlarge": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "d2.4xlarge": {
+    "cpu": 16,
+    "mem": 122
+  },
+  "c7i.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "im4gn.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "r5ad.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "i3.8xlarge": {
+    "cpu": 32,
+    "mem": 244
+  },
+  "m6id.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "r5n.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "c6in.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "im4gn.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "m7i.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "vt1.24xlarge": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "m5d.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "m7i-flex.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "r8g.metal-48xl": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "c6gn.8xlarge": {
+    "cpu": 32,
+    "mem": 64
+  },
+  "m6idn.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "c8gd.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "m6i.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "p3.16xlarge": {
+    "cpu": 64,
+    "mem": 488
+  },
+  "r6a.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "t2.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "c6a.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "x1e.xlarge": {
+    "cpu": 4,
+    "mem": 122
+  },
+  "c6i.metal": {
+    "cpu": 128,
+    "mem": 256
+  },
+  "i3en.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "r8i-flex.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "m8g.metal-24xl": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "g4ad.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "m5n.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "m8a.metal-24xl": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "m5n.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "r6id.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "c5.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "r8i.metal-48xl": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "r5a.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "c6id.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "c7g.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "m8i-flex.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "r6gd.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "c8g.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "m5n.24xlarge": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "r7iz.metal-32xl": {
+    "cpu": 128,
+    "mem": 1024
+  },
+  "c3.2xlarge": {
+    "cpu": 8,
+    "mem": 15
+  },
+  "r5dn.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "m5.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "i3.16xlarge": {
+    "cpu": 64,
+    "mem": 488
+  },
+  "c8gn.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "m5ad.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "m8gd.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "r5d.metal": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "m5.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "i8g.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "m7g.medium": {
+    "cpu": 1,
+    "mem": 4
+  },
+  "c5a.8xlarge": {
+    "cpu": 32,
+    "mem": 64
+  },
+  "r5a.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "r4.large": {
+    "cpu": 2,
+    "mem": 15
+  },
+  "c7g.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "inf1.24xlarge": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "x2iedn.24xlarge": {
+    "cpu": 96,
+    "mem": 3072
+  },
+  "x2iezn.6xlarge": {
+    "cpu": 24,
+    "mem": 768
+  },
+  "i7i.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "a1.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "m8a.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "im4gn.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "z1d.6xlarge": {
+    "cpu": 24,
+    "mem": 192
+  },
+  "c6gn.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "i4i.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "r7g.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "r4.8xlarge": {
+    "cpu": 32,
+    "mem": 244
+  },
+  "r7i.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "r5.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "m7g.metal": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "c7gd.metal": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "c7gd.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "r5ad.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "x2iezn.metal": {
+    "cpu": 48,
+    "mem": 1536
+  },
+  "m5a.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "r6idn.32xlarge": {
+    "cpu": 128,
+    "mem": 1024
+  },
+  "m8gd.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "m8i.24xlarge": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "m8a.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "m5dn.24xlarge": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "i3en.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "c5ad.8xlarge": {
+    "cpu": 32,
+    "mem": 64
+  },
+  "z1d.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "g4dn.16xlarge": {
+    "cpu": 64,
+    "mem": 256
+  },
+  "m4.10xlarge": {
+    "cpu": 40,
+    "mem": 160
+  },
+  "m7a.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "m6idn.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "r8a.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "d3.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "c6gn.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "c6g.medium": {
+    "cpu": 1,
+    "mem": 2
+  },
+  "t3.small": {
+    "cpu": 2,
+    "mem": 2
+  },
+  "m6gd.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "i7ie.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "r5d.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "m6a.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "m7i-flex.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "m5a.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "c8gn.medium": {
+    "cpu": 1,
+    "mem": 2
+  },
+  "i8g.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "r8gd.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "c8g.16xlarge": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "x2iedn.8xlarge": {
+    "cpu": 32,
+    "mem": 1024
+  },
+  "x1.32xlarge": {
+    "cpu": 128,
+    "mem": 1952
+  },
+  "m6in.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "m6id.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "c6id.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "r8g.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "m5d.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "r7i.48xlarge": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "c6id.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "f1.4xlarge": {
+    "cpu": 16,
+    "mem": 244
+  },
+  "r4.4xlarge": {
+    "cpu": 16,
+    "mem": 122
+  },
+  "r6in.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "r5dn.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "i3en.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "m8i-flex.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "g5.48xlarge": {
+    "cpu": 192,
+    "mem": 768
+  },
+  "i7ie.6xlarge": {
+    "cpu": 24,
+    "mem": 192
+  },
+  "r6i.32xlarge": {
+    "cpu": 128,
+    "mem": 1024
+  },
+  "c5n.xlarge": {
+    "cpu": 4,
+    "mem": 10
+  },
+  "m7i.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "m3.medium": {
+    "cpu": 1,
+    "mem": 3
+  },
+  "m8i-flex.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "i7i.48xlarge": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "r7a.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "r7gd.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "p3.8xlarge": {
+    "cpu": 32,
+    "mem": 244
+  },
+  "m2.xlarge": {
+    "cpu": 2,
+    "mem": 17
+  },
+  "c5ad.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "r7g.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "c6g.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "c6g.8xlarge": {
+    "cpu": 32,
+    "mem": 64
+  },
+  "r7a.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "r8i-flex.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "r5b.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "f1.16xlarge": {
+    "cpu": 64,
+    "mem": 976
+  },
+  "m8i-flex.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "r6gd.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "g5.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "c7gn.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "r8i-flex.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "i4i.xlarge": {
+    "cpu": 4,
+    "mem": 32
+  },
+  "c7gn.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "m7a.metal-48xl": {
+    "cpu": 192,
+    "mem": 768
+  },
+  "m5a.24xlarge": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "m7i-flex.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "c7gn.medium": {
+    "cpu": 1,
+    "mem": 2
+  },
+  "m8i.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "r7g.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "c8g.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "z1d.3xlarge": {
+    "cpu": 12,
+    "mem": 96
+  },
+  "m6in.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "r6a.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "i4i.32xlarge": {
+    "cpu": 128,
+    "mem": 1024
+  },
+  "m6gd.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "i8ge.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "i3.4xlarge": {
+    "cpu": 16,
+    "mem": 122
+  },
+  "i8ge.6xlarge": {
+    "cpu": 24,
+    "mem": 192
+  },
+  "m6a.32xlarge": {
+    "cpu": 128,
+    "mem": 512
+  },
+  "r6i.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "r6g.metal": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "r6g.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "t2.small": {
+    "cpu": 1,
+    "mem": 2
+  },
+  "c6gd.2xlarge": {
+    "cpu": 8,
+    "mem": 16
+  },
+  "i3.2xlarge": {
+    "cpu": 8,
+    "mem": 61
+  },
+  "m8g.medium": {
+    "cpu": 1,
+    "mem": 4
+  },
+  "c7gd.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "c7gn.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "c6gd.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "c6id.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "is4gen.medium": {
+    "cpu": 1,
+    "mem": 6
+  },
+  "x1e.4xlarge": {
+    "cpu": 16,
+    "mem": 488
+  },
+  "i7i.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "m3.large": {
+    "cpu": 2,
+    "mem": 7
+  },
+  "c6g.4xlarge": {
+    "cpu": 16,
+    "mem": 32
+  },
+  "c6gd.medium": {
+    "cpu": 1,
+    "mem": 2
+  },
+  "t3a.nano": {
+    "cpu": 2,
+    "mem": 0
+  },
+  "r6idn.12xlarge": {
+    "cpu": 48,
+    "mem": 384
+  },
+  "m6id.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "c6i.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "m7i.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "m8i.96xlarge": {
+    "cpu": 384,
+    "mem": 1536
+  },
+  "c8a.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "r7i.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "c6i.xlarge": {
+    "cpu": 4,
+    "mem": 8
+  },
+  "x2iedn.32xlarge": {
+    "cpu": 128,
+    "mem": 4096
+  },
+  "t2.nano": {
+    "cpu": 1,
+    "mem": 0
+  },
+  "c8gn.24xlarge": {
+    "cpu": 96,
+    "mem": 192
+  },
+  "m6a.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "m6id.24xlarge": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "i7ie.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "m6a.48xlarge": {
+    "cpu": 192,
+    "mem": 768
+  },
+  "m6i.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "r8g.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "r7iz.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "t3a.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "m8i-flex.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "d3en.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "i3en.metal": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "c6a.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "c6gd.8xlarge": {
+    "cpu": 32,
+    "mem": 64
+  },
+  "c6g.metal": {
+    "cpu": 64,
+    "mem": 128
+  },
+  "r7iz.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "g4dn.8xlarge": {
+    "cpu": 32,
+    "mem": 128
+  },
+  "m1.small": {
+    "cpu": 1,
+    "mem": 1
+  },
+  "r6i.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "i8ge.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "g4dn.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "r6in.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "p3dn.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "r5n.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "c6gd.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "r8i-flex.16xlarge": {
+    "cpu": 64,
+    "mem": 512
+  },
+  "r5dn.24xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "g4dn.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "d3en.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "hpc7a.48xlarge": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "m7gd.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "is4gen.8xlarge": {
+    "cpu": 32,
+    "mem": 192
+  },
+  "m8a.24xlarge": {
+    "cpu": 96,
+    "mem": 384
+  },
+  "m8i.metal-48xl": {
+    "cpu": 192,
+    "mem": 768
+  },
+  "m6a.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "c5.18xlarge": {
+    "cpu": 72,
+    "mem": 144
+  },
+  "c8a.metal-48xl": {
+    "cpu": 192,
+    "mem": 384
+  },
+  "t3a.micro": {
+    "cpu": 2,
+    "mem": 1
+  },
+  "r5n.metal": {
+    "cpu": 96,
+    "mem": 768
+  },
+  "m7a.large": {
+    "cpu": 2,
+    "mem": 8
+  },
+  "c6in.metal": {
+    "cpu": 128,
+    "mem": 256
+  },
+  "c5a.large": {
+    "cpu": 2,
+    "mem": 4
+  },
+  "i3en.6xlarge": {
+    "cpu": 24,
+    "mem": 192
+  },
+  "r8gd.2xlarge": {
+    "cpu": 8,
+    "mem": 64
+  },
+  "m5a.12xlarge": {
+    "cpu": 48,
+    "mem": 192
+  },
+  "m1.medium": {
+    "cpu": 1,
+    "mem": 3
+  },
+  "r8a.4xlarge": {
+    "cpu": 16,
+    "mem": 128
+  },
+  "c7i.48xlarge": {
+    "cpu": 192,
+    "mem": 384
+  },
+  "m6g.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "r6i.large": {
+    "cpu": 2,
+    "mem": 16
+  },
+  "r8gd.48xlarge": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "m8gd.4xlarge": {
+    "cpu": 16,
+    "mem": 64
+  },
+  "d2.xlarge": {
+    "cpu": 4,
+    "mem": 30
+  },
+  "g4ad.xlarge": {
+    "cpu": 4,
+    "mem": 16
+  },
+  "r7a.48xlarge": {
+    "cpu": 192,
+    "mem": 1536
+  },
+  "m6g.medium": {
+    "cpu": 1,
+    "mem": 4
+  },
+  "i4i.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "m7i.metal-48xl": {
+    "cpu": 192,
+    "mem": 768
+  },
+  "m1.large": {
+    "cpu": 2,
+    "mem": 7
+  },
+  "r8i.8xlarge": {
+    "cpu": 32,
+    "mem": 256
+  },
+  "c6gd.12xlarge": {
+    "cpu": 48,
+    "mem": 96
+  },
+  "m6i.2xlarge": {
+    "cpu": 8,
+    "mem": 32
+  },
+  "c5d.9xlarge": {
+    "cpu": 36,
+    "mem": 72
+  }
+}
